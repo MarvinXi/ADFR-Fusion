@@ -1,5 +1,5 @@
 # ADFR-Fusion: Animal-Derived Food Resources Unpleasant-Odor Fusion model #
-<img width="2000" height="1027" alt="image" src="<<img width="4248" height="2196" alt="图片1" src="https://github.com/user-attachments/assets/ef852b26-20a6-4d89-a9d8-22bf3260c30b" />
+<img width="2000" height="1027" alt="image" src="<<src="https://github.com/user-attachments/assets/ef852b26-20a6-4d89-a9d8-22bf3260c30b" />
 
 # Overview #
 ADFR-Fusion is a machine learning model for predicting the odor classification of volatile compounds. The model combines molecular fingerprints (PubChem, MACCS, FCFP) with odor descriptor features to classify compounds into categories of unpleasant and neutral or pleasant. 
